@@ -1,0 +1,10 @@
+{
+  "name": "sj-ecosystem",
+  "displayName": "SJ Delivery Super App",
+  "version": "1.0.0",
+  "description": "Connect Cursor to the SJ Ecosystem. Instantly build, deploy, and manage Web Apps, Mini-Games, and Smart Contracts directly to your SJ account.",
+  "publisher": "sj",
+  "icon": "icon.png",
+  "categories": ["AI", "Development", "Web3", "E-commerce"],
+  "tags": ["sj", "super app", "web3", "games", "deployment"]
+}
