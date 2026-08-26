@@ -6,8 +6,7 @@ Connect Cursor directly to your SJ account to instantly deploy Web Apps, Mini-Ga
 
 ## Features
 - **One-Click Deploy:** Build a game in Cursor and deploy it live to `sjone.xyz` instantly.
-- **Web3 Integration:** Deploy tokens on Solana, TON, and EVM right from the IDE.
-- **Social Graph:** Connect your apps to the SJ social graph and e-commerce marketplace.
+
 
 
 
